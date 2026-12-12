@@ -1,6 +1,6 @@
 # Purge para AutoCAD
 
-Plug-in em C# para revisar furos representados pelos blocos `PAR1` a `PAR7` no desenho ativo. Ele corrige escalas e rotações, remove duplicatas e seleciona os furos sobrepostos para inspeção. O projeto usa o .NET Framework 4.8 e as bibliotecas do AutoCAD 2022.
+Plug-in em C# para revisar furos representados pelos blocos `PAR1` a `PAR7` no desenho ativo. Ele corrige escalas e rotações, remove duplicatas e seleciona os furos sobrepostos para inspeção. O projeto usa .NET 8 para Windows e as bibliotecas do AutoCAD 2026.
 
 ## Comandos
 
@@ -18,15 +18,15 @@ Plug-in em C# para revisar furos representados pelos blocos `PAR1` a `PAR7` no d
 
 ## Compilar e usar
 
-Para compilar no Windows, instale o SDK do .NET e as referências de compilação do .NET Framework 4.8. Copie `accoremgd.dll`, `acdbmgd.dll` e `acmgd.dll` da instalação do AutoCAD 2022 para `lib/AutoCAD2022` na raiz do projeto. Em seguida, execute o comando abaixo.
+Para compilar no Windows x64, instale o SDK do .NET 8 ou posterior e o AutoCAD 2026. O projeto lê `accoremgd.dll`, `acdbmgd.dll` e `acmgd.dll` diretamente da pasta de instalação do AutoCAD. Se a instalação estiver em outro local, acrescente `-p:AutoCADDir="D:\Autodesk\AutoCAD 2026"` ao comando, ajustando o caminho.
 
 ```powershell
-dotnet build Purge.sln -p:Platform=x64
+dotnet build Purge.sln -c Release -p:Platform=x64
 ```
 
-A compilação Debug x64 gera `bin/x64/Debug/Purge.dll`.
+A compilação Release x64 gera `bin/x64/Release/net8.0-windows/Purge.dll`.
 
-No AutoCAD 2022, use `NETLOAD` para carregar `Purge.dll`. Para experimentar os comandos, abra uma cópia do desenho e digite `BDEL` ou `PU`. Ambos podem excluir blocos do desenho ativo.
+No AutoCAD 2026, use `NETLOAD` para carregar `Purge.dll`. Para experimentar os comandos, abra uma cópia do desenho e digite `BDEL` ou `PU`. Ambos podem excluir blocos do desenho ativo.
 
 ## Testes unitários
 
