@@ -1,5 +1,5 @@
-using Seltte.Purge.Domain.Comparers;
-using Seltte.Purge.Domain.Entities;
+using Purge.Domain.Comparers;
+using Purge.Domain.Entities;
 using Xunit;
 
 namespace Purge.Tests.Domain.Comparers

@@ -1,6 +1,6 @@
 using System.Collections.Generic;
-using Seltte.Purge.Application.Services;
-using Seltte.Purge.Domain.Entities;
+using Purge.Application.Services;
+using Purge.Domain.Entities;
 using Xunit;
 
 namespace Purge.Tests.Application.Services

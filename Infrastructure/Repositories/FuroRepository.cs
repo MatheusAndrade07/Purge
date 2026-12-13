@@ -1,14 +1,14 @@
 ﻿using Autodesk.AutoCAD.DatabaseServices;
 using Autodesk.AutoCAD.EditorInput;
-using Seltte.Purge.Application.Interfaces;
-using Seltte.Purge.Domain.Constants;
-using Seltte.Purge.Domain.Entities;
-using Seltte.Purge.Infrastructure.Extensions;
+using Purge.Application.Interfaces;
+using Purge.Domain.Constants;
+using Purge.Domain.Entities;
+using Purge.Infrastructure.Extensions;
 using System;
 using System.Collections.Generic;
 using AcApp = Autodesk.AutoCAD.ApplicationServices.Application;
 
-namespace Seltte.Purge.Infrastructure.Repositories
+namespace Purge.Infrastructure.Repositories
 {
     public class FuroRepository : IFuroRepository
     {

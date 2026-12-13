@@ -1,11 +1,11 @@
-using Seltte.Purge.Application.Interfaces;
-using Seltte.Purge.Domain.Comparers;
-using Seltte.Purge.Domain.Entities;
+using Purge.Application.Interfaces;
+using Purge.Domain.Comparers;
+using Purge.Domain.Entities;
 using System;
 using System.Collections.Generic;
 using System.Linq;
 
-namespace Seltte.Purge.Application.Services
+namespace Purge.Application.Services
 {
     public class FuroProcessorService : IFuroProcessorService
     {

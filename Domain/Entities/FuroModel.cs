@@ -1,4 +1,4 @@
-﻿namespace Seltte.Purge.Domain.Entities
+﻿namespace Purge.Domain.Entities
 {
     public class FuroModel
     {
