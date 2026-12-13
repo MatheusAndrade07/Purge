@@ -5,7 +5,7 @@ using System.Text;
 using System.Threading.Tasks;
 using Autodesk.AutoCAD.DatabaseServices;
 
-namespace Seltte.Purge.Infrastructure.Extensions
+namespace Purge.Infrastructure.Extensions
 {
     public static class AutoCadTransactionExtensions
     {

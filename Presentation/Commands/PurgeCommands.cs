@@ -1,11 +1,11 @@
 ﻿using Autodesk.AutoCAD.DatabaseServices;
 using Autodesk.AutoCAD.Runtime;
-using Seltte.Purge.Application.Services;
-using Seltte.Purge.Infrastructure.Repositories;
+using Purge.Application.Services;
+using Purge.Infrastructure.Repositories;
 using System.Collections.Generic;
 using AcApp = Autodesk.AutoCAD.ApplicationServices.Application;
 
-namespace Seltte.Purge.Presentation.Commands
+namespace Purge.Presentation.Commands
 {
     public class PurgeCommands
     {

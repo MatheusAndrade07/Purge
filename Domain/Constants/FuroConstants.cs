@@ -4,7 +4,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace Seltte.Purge.Domain.Constants
+namespace Purge.Domain.Constants
 {
     public static class FuroConstants
     {

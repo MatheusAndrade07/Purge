@@ -3,9 +3,9 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
-using Seltte.Purge.Domain.Entities;
+using Purge.Domain.Entities;
 
-namespace Seltte.Purge.Domain.Comparers
+namespace Purge.Domain.Comparers
 {
     public class FuroDuplicataComparer : IEqualityComparer<FuroModel>
     {

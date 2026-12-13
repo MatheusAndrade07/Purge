@@ -4,9 +4,9 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using Autodesk.AutoCAD.DatabaseServices;
-using Seltte.Purge.Domain.Entities;
+using Purge.Domain.Entities;
 
-namespace Seltte.Purge.Application.Interfaces
+namespace Purge.Application.Interfaces
 {
     public interface IFuroRepository
     {
